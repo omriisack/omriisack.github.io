@@ -5,10 +5,6 @@ navbar_title: Home
 ---
 {% include widgets/profile_card.html %}
 
-{% include widgets/debug_repo_name.html %}
-
-{% include widgets/debug_url.html %}
-
 {% if site.data.display.homepage.show_experience %}
     {% include widgets/experience_card.html %}
 {% endif %}
@@ -28,3 +24,12 @@ navbar_title: Home
         title='<i class="fas fa-star"></i> Selected Publications'
     %}
 {% endif %}
+
+<div class="card mt-3 p-3">
+    <h3 class="card-title font-weight-medium"><i class="fas fa-video"></i> Video</h3>
+    <video controls controlsList="nodownload noplaybackrate" disablepictureinpicture
+           oncontextmenu="return false;" playsinline preload="metadata"
+           style="width:100%;height:auto;">
+        <source src="{{ '/assets/videos/farkas-witness.mp4' | relative_url }}" type="video/mp4">
+    </video>
+</div>
