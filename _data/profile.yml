@@ -24,7 +24,7 @@ short_bio: >-
   <p style="font-size: 20px, font-family: 'Trebuchet MS', sans-serif">
     I earned both my B.Sc. in computer science and mathematics in the "Amirim" honors program, and my M.Sc. in computer science from HUJI.
   </p>
-  <p style="font-size: 20px; font-family: 'Trebuchet MS', sans-serif">
+  <p style="font-size: 20px, font-family: 'Trebuchet MS', sans-serif">
     You can watch a short lightweight (and AI generated) video summarizing some of my papers <a href="/assets/videos/farkas-witness.mp4" target="_blank" onclick="window.open(this.href, 'videoWindow', 'width=960,height=540'); return false;">here</a>.
   </p>
 
